@@ -33,12 +33,14 @@ class Player : public GameObject {
         void resolveCollision(const Platform& p);
 //        void resolveEnemyCollision(Enemy& e);
         void bounce();
-//        void collectCoin(Coin& c);
+        void collectCoin(Coin& c);
 //        void takeDamage();
         void respawn();
         void setSpawn(float x, float y);
         bool isAlive() const;
         void resetRun();
+        void setName(const string& newName);
+        string getName() const;
         int getScore() const;
         int getLives() const;
         Player& operator+=(int points);
