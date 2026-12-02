@@ -10,7 +10,6 @@
 using namespace sf;
 using namespace std;
 
-
 class AssetManager {
     private:
         map<string, SoundBuffer> soundBuffers;
